@@ -1,5 +1,7 @@
 # Inventario — Administración del Inventario
 
+Usando Python y ayuda de Claude Code esta aplicación ayuda con el manejo de inventario.
+
 Aplicación de escritorio para Windows que administra el inventario en varias bodegas. Reemplaza un libro de Excel por una aplicación más rápida y segura, con una base de datos local.
 
 Hecha con **Python**, **PySide6** (Qt) y **SQLite**.
