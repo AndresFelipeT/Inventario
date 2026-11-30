@@ -1,0 +1,41 @@
+# --- Python: entorno y cachés ---------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# --- Archivos generados -----------------------------------------------------------
+build/
+dist/
+*.spec
+
+# --- Datos privados: la base de datos, copias de seguridad y libros de Excel -------
+data/
+backup/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.xlsx
+*.xlsm
+*.csv
+# (los libros de Excel del usuario, por si acaso, también por nombre)
+Dashboard*Inventario*.xlsm
+Inventario inicial*.xlsx
+# Excepción: los libros de ejemplo, con productos inventados, sí se suben.
+!ejemplos/*.xlsx
+
+# --- Logo de la empresa (va junto al .exe, no dentro del programa) ----------------
+logo.png
+logo.jpg
+logo.jpeg
+Imagenes/
+
+# --- Windows y Google Drive -------------------------------------------------------
+desktop.ini
+Thumbs.db
+
+# --- Configuración local de herramientas ------------------------------------------
+.claude/settings.local.json
+.vscode/
+.idea/

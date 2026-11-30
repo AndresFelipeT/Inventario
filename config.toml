@@ -1,0 +1,5 @@
+# Configuración de la App Inventario.
+# Después de cambiar un valor, cierre y vuelva a abrir la aplicación.
+
+# Avisos de stock bajo: se avisa de los productos con 0 <= DISPONIBLE <= este número.
+umbral_stock_bajo = 500
