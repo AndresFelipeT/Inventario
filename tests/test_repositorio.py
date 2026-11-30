@@ -242,7 +242,7 @@ def test_formato_costo(valor, esperado):
 
 def test_formatos_aceptan_numeros_de_numpy():
     # Por robustez: los formatos aceptan también números de numpy.
-    import numpy as np
+    np = pytest.importorskip("numpy")  # numpy no es dependencia de la app
 
     assert formato_cantidad(np.float64(1500.0)) == "1,500"
     assert formato_costo(np.float64(2.5)) == "$2.50"
